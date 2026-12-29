@@ -1,892 +1,251 @@
 <!doctype html>
+<!--
+Final version, home page.
+
+Top      Name, the theme in one line, and three ways to act.
+Short    The one paragraph. Underlined words open the matching line below.
+Proof    Every line opens the proof beside it (wide) or under it (narrow). Grouped Next, Now, Done.
+Contact  Address and LinkedIn in plain sight, each with a Copy button.
+
+The page works without home.js: the address (#calls and so on) picks the line, and Copy hides itself.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cole Stepanik | AI Projects and Resume</title>
-<meta name="description" content="Cole Stepanik is a Finance and Accounting senior at UMass Lowell (May 2027) who builds AI tools for markets, deal sourcing, and research. Portfolio of AI projects and full resume.">
-<meta name="author" content="Cole Stepanik">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta name="theme-color" content="#0a0a0b">
 <link rel="canonical" href="https://colestepanik.vercel.app/">
-<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary">
-
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Cole Stepanik | AI Projects and Resume">
-<meta property="og:description" content="Finance and Accounting senior at UMass Lowell building AI tools for markets, deal sourcing, and research.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cole Stepanik | Private capital markets and alternatives">
+<meta property="og:description" content="Cole Stepanik, Finance and Accounting senior at UMass Lowell. Private capital markets and alternatives, starting May 2027.">
 <meta property="og:url" content="https://colestepanik.vercel.app/">
-<meta property="og:image" content="https://colestepanik.vercel.app/img/og-cole.jpg">
+<meta property="og:image" content="https://colestepanik.vercel.app/img/og-cole-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
-<meta property="og:image:alt" content="Cole Stepanik in a navy suit, hands in his pockets, beside the headline: Cole Stepanik does the work, then automates it.">
-<meta property="profile:first_name" content="Cole">
-<meta property="profile:last_name" content="Stepanik">
+<meta property="og:image:alt" content="Cole Stepanik, smiling in a navy suit, beside his name and the words private capital markets and alternatives">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://colestepanik.vercel.app/img/og-cole.jpg">
-
+<meta name="twitter:image" content="https://colestepanik.vercel.app/img/og-cole-2.jpg">
+<meta name="description" content="Cole Stepanik, Finance and Accounting senior at UMass Lowell. Private capital markets and alternatives, starting May 2027.">
+<meta name="theme-color" content="#08090b">
+<title>Cole Stepanik | Private capital markets and alternatives</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231a1a1c'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-weight='600' font-size='24' fill='%23ededf0' text-anchor='middle'%3ECS%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="sections/hero/section.css">
-<link rel="stylesheet" href="sections/ownerhound/section.css">
-<link rel="stylesheet" href="sections/work/section.css">
-<link rel="stylesheet" href="sections/about/section.css">
-<link rel="stylesheet" href="sections/umass/section.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-
-<!-- Structured data: what search engines and AI assistants read to understand who you are. -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://colestepanik.vercel.app/#person",
-      "name": "Cole Stepanik",
-      "givenName": "Cole",
-      "familyName": "Stepanik",
-      "url": "https://colestepanik.vercel.app/",
-      "email": "mailto:colestepanik39@gmail.com",
-      "contactPoint": {"@type": "ContactPoint", "contactType": "inquiries", "email": "cole_stepanik@student.uml.edu"},
-      "jobTitle": "Finance and Accounting Student, UMass Lowell Class of 2027",
-      "description": "Finance and Accounting senior at the UMass Lowell Manning School of Business who builds AI tools for markets, deal sourcing, and research. Founder of Commonwealth Capital Research, Senior Class President, and captain of the UMass Lowell Intercollegiate Sales Team.",
-      "address": {"@type": "PostalAddress", "addressRegion": "MA", "addressCountry": "US"},
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Massachusetts Lowell",
-        "department": "Manning School of Business",
-        "url": "https://www.uml.edu/"
-      },
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "FINRA Securities Industry Essentials (SIE)",
-        "credentialCategory": "certification",
-        "recognizedBy": {"@type": "Organization", "name": "FINRA"}
-      },
-      "worksFor": {"@type": "Organization", "name": "Anoush Holdings"},
-      "founder": {"@type": "Organization", "@id": "https://colestepanik.vercel.app/#ccr", "name": "Commonwealth Capital Research", "description": "Student-led investment research organization at UMass Lowell"},
-      "memberOf": [
-        {"@type": "Organization", "name": "UMass Lowell Class of 2027", "description": "Senior Class President"},
-        {"@type": "Organization", "name": "UMass Lowell Intercollegiate Sales Team", "description": "Captain"},
-        {"@type": "Organization", "name": "AI Multidisciplinary Society (AIM), UMass Lowell", "description": "Finance Chair"},
-        {"@type": "Organization", "name": "UMass Lowell Accounting Society", "description": "Communications Chair"}
-      ],
-      "knowsAbout": ["Investment banking", "Sales and trading", "Private equity", "Search funds", "Deal sourcing", "Equity research", "Financial statement analysis", "Generative AI", "Claude", "Claude Code", "AI agents", "Workflow automation", "Excel VBA", "Tableau", "Bloomberg Terminal"],
-      "award": ["1st Place, UML Manning Sales Challenge (Pfizer)", "1st Place, ALKU Sales Challenge", "1st Place, Medicus Sales Competition", "4th Place, CSI Invitational Collegiate Sales Challenge"],
-      "sameAs": ["https://www.linkedin.com/in/cole-stepanik/"]
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://colestepanik.vercel.app/#page",
-      "url": "https://colestepanik.vercel.app/",
-      "name": "Cole Stepanik | AI Projects and Resume",
-      "mainEntity": {"@id": "https://colestepanik.vercel.app/#person"},
-      "dateModified": "2026-10-28",
-      "hasPart": {"@type": "HowTo", "name": "Build your own 2nd Brain with Obsidian and Claude or ChatGPT", "url": "https://colestepanik.vercel.app/brain.html"}
-    },
-    {
-      "@type": "ItemList",
-      "name": "AI projects by Cole Stepanik",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "Ownerhound", "url": "https://ownerhound.com", "applicationCategory": "BusinessApplication", "author": {"@id": "https://colestepanik.vercel.app/#person"}, "description": "Cold call workspace that verifies phones, owners, licenses, and business entities against company websites and state records, then runs each call on one screen."}},
-        {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "2nd Brain", "applicationCategory": "ProductivityApplication", "author": {"@id": "https://colestepanik.vercel.app/#person"}, "description": "Personal operating system built on an Obsidian vault and Claude skills that loads context, makes decisions by stated rules, and keeps a dated log."}},
-        {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "CCR Research Pipeline", "applicationCategory": "BusinessApplication", "author": {"@id": "https://colestepanik.vercel.app/#person"}, "description": "Two Claude skills that research a finance topic and produce a finished newsletter article for Commonwealth Capital Research."}}
-      ]
-    }
-  ]
-}
-</script>
-
-<style>
-
-/* ---------- Sections ---------- */
-.section { padding: 136px 0; position: relative; }
-.section-head { text-align: center; max-width: 760px; margin: 0 auto; }
-
-
-/* ---------- Resume: the timeline ----------
-   One arrow runs down the middle. Each role is a branch off it: school to the left, career to the right.
-   Grouped by time segment, start dates only, not drawn to scale. */
-.print-resume { display: none; }
-.tl { --mid: 56px; --branch: 72px; --spine: rgb(255 255 255 / .12); position: relative; margin-top: 64px; padding-bottom: 72px; view-timeline-name: --tl; }
-.tl-line { position: absolute; left: 50%; top: 56px; bottom: 34px; width: 2px; margin-left: -1px; background: var(--spine); border-radius: 2px; overflow: hidden; }
-.tl-line span { position: absolute; inset: 0; background: var(--fg-2); transform-origin: 50% 0; }
-.tl-arrow { position: absolute; left: 50%; bottom: 30px; width: 14px; height: 14px; margin-left: -7px; border-right: 2px solid var(--fg-2); border-bottom: 2px solid var(--fg-2); transform: rotate(45deg); }
-.tl-heads { display: grid; grid-template-columns: 1fr var(--mid) 1fr; font: 500 12px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); margin-bottom: 18px; }
-.tl-heads span:first-child { text-align: right; padding-right: var(--branch); }
-.tl-heads span:last-child { padding-left: var(--branch); }
-.band { display: grid; grid-template-columns: 1fr var(--mid) 1fr; align-items: start; padding: 22px 0 30px; }
-.band-year { grid-column: 2; grid-row: 1; justify-self: center; position: sticky; top: calc(var(--nav-h) + 18px); z-index: 2; }
-.band-year span { display: inline-block; padding: 8px 14px; border-radius: 999px; font: 500 13px/1 var(--mono); letter-spacing: .06em; color: var(--fg); background: var(--surface-2); border: 1px solid var(--line-strong); box-shadow: 0 0 0 6px var(--bg); white-space: nowrap; }
-.band-side { list-style: none; margin: 0; padding: 56px 0 0; display: grid; gap: 26px; grid-row: 1; }
-.band-side.school { grid-column: 1; }
-.band-side.career { grid-column: 3; }
-.ev { position: relative; display: flex; align-items: center; gap: 14px; min-height: 48px; }
-.school .ev { flex-direction: row-reverse; text-align: right; padding-right: var(--branch); }
-.career .ev { padding-left: var(--branch); }
-/* the branch: from the arrow out to the role, with a joint on the arrow */
-.ev-branch { position: absolute; top: 50%; height: 2px; margin-top: -1px; width: calc(var(--mid) / 2 + var(--branch) - 10px); background: rgb(255 255 255 / .28); border-radius: 2px; }
-.school .ev-branch { right: calc(-1 * var(--mid) / 2); transform-origin: 100% 50%; }
-.career .ev-branch { left: calc(-1 * var(--mid) / 2); transform-origin: 0 50%; }
-.ev::after { content: ""; position: absolute; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--fg-2); box-shadow: 0 0 0 4px var(--bg); }
-.school .ev::after { right: calc(-1 * var(--mid) / 2 - 5px); }
-.career .ev::after { left: calc(-1 * var(--mid) / 2 - 5px); }
-.ev-logo { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; padding: 7px; background: var(--surface-2); border: 1px solid var(--line-strong); }
-.ev-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-.ev-logo.icon { font-size: 21px; color: var(--fg); }
-.ev-logo.fill { padding: 0; overflow: hidden; }
-.ev-logo.fill img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; }
-.ev-txt { min-width: 0; }
-.ev-date { display: block; font: 500 11.5px/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--mute); margin-bottom: 4px; }
-.ev b { display: block; font: 500 17px/1.25 var(--sans); color: var(--fg); }
-.ev-org { display: block; font-size: 14px; color: var(--fg-2); margin-top: 2px; }
-@media (prefers-reduced-motion: no-preference) {
-  /* branch grows out of the arrow, then the role fades in at its tip */
-  .js .ev[data-reveal] { opacity: 1; transform: none; }
-  .js .ev .ev-branch { transform: scaleX(0); transition: transform .7s var(--ease); transition-delay: calc(var(--i) * 90ms); }
-  .js .ev::after { transform: scale(0); transition: transform .4s var(--ease); transition-delay: calc(var(--i) * 90ms); }
-  .js .ev .ev-logo, .js .ev .ev-txt { opacity: 0; transform: translateX(var(--nudge, 14px)); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i) * 90ms + 380ms); }
-  .js .school .ev { --nudge: -14px; }
-  .js .ev.in .ev-branch, .js .ev.in::after { transform: none; }
-  .js .ev.in .ev-logo, .js .ev.in .ev-txt { opacity: 1; transform: none; }
-  .js .band-year[data-reveal] { transform: scale(.8); }
-  .js .band-year[data-reveal].in { transform: none; }
-  .js .tl-arrow[data-reveal] { transform: rotate(45deg) translate(-6px, -6px); }
-  .js .tl-arrow[data-reveal].in { transform: rotate(45deg); }
-  @supports (animation-timeline: view()) {
-    .tl-line span { animation: tl-fill linear both; animation-timeline: --tl; animation-range: entry 35% exit 55%; }
-  }
-}
-@keyframes tl-fill { from { transform: scaleY(0); } }
-
-/* ---------- Resume: the printable sheet ---------- */
-.resume-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-.paper { margin-top: 0; background: var(--paper); color: var(--paper-ink); border-radius: 20px; padding: 64px clamp(24px, 5vw, 72px); transform-origin: 50% 0%; box-shadow: 0 40px 100px rgb(0 0 0 / .35); }
-.paper a { color: var(--paper-ink); text-underline-offset: 3px; text-decoration-color: var(--paper-line); }
-.paper a:hover { text-decoration-color: currentColor; }
-.paper-top { display: flex; justify-content: space-between; align-items: end; gap: 24px 48px; flex-wrap: wrap; padding-bottom: 28px; border-bottom: 2px solid var(--paper-ink); }
-.paper-top h3 { font: 500 clamp(32px, 3.6vw, 46px)/1 var(--sans); letter-spacing: -.03em; margin: 0; }
-.paper-contact { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 14px; }
-.paper-contact a, .paper-contact span { display: inline-flex; align-items: center; gap: 6px; color: var(--paper-ink-2); }
-.r-sec { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 36px 0; border-bottom: 1px solid var(--paper-line); }
-.r-sec:last-child { border-bottom: 0; padding-bottom: 0; }
-.r-label { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-ink-2); margin: 3px 0 0; }
-.job + .job { margin-top: 32px; }
-.job-top { display: flex; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; }
-.job-top strong { font-weight: 600; font-size: 17px; letter-spacing: -.01em; }
-.job-top .when { font: 400 13px/1.7 var(--mono); color: var(--paper-ink-2); white-space: nowrap; }
-.job .role { color: var(--paper-ink-2); margin-top: 2px; }
-.job-top .role-inline { color: var(--paper-ink-2); margin-left: 12px; padding-left: 12px; border-left: 1px solid currentColor; }
-.job ul { margin: 12px 0 0; padding-left: 18px; color: #2b2b2e; font-size: 15px; }
-.job li { margin-bottom: 6px; }
-.job li::marker { color: #9a9aa0; }
-.edu-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
-.fact { border: 1px solid var(--paper-line); border-radius: 14px; padding: 14px 16px; }
-.fact b { display: block; font: 600 22px/1.1 var(--sans); letter-spacing: -.02em; }
-.fact span { font-size: 13px; color: var(--paper-ink-2); }
-.coursework { font-size: 14px; color: var(--paper-ink-2); margin: 14px 0 0; }
-.lead-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 32px; }
-.lead-grid div b { display: block; font-weight: 600; }
-.lead-grid div span { font-size: 14px; color: var(--paper-ink-2); }
-.wins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.win { background: var(--paper-ink); color: var(--paper); border-radius: 14px; padding: 18px 18px 20px; }
-.win b { display: block; font: 600 34px/1 var(--sans); letter-spacing: -.03em; margin-bottom: 10px; }
-.win span { font-size: 14px; line-height: 1.4; color: #c9c9cf; }
-.more-wins { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; font-size: 15px; }
-.more-wins li { display: flex; justify-content: space-between; gap: 16px; }
-.more-wins li span:last-child { font: 500 13px/1.6 var(--mono); white-space: nowrap; }
-.skills { margin: 0; display: grid; gap: 10px; font-size: 15px; color: #2b2b2e; }
-.skills div { display: grid; grid-template-columns: 90px 1fr; gap: 12px; }
-.skills dt { font-weight: 600; color: var(--paper-ink); }
-.skills dd { margin: 0; }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .paper { animation: paper-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
-  }
-}
-@keyframes paper-rise { from { transform: translateY(96px) scale(.94); opacity: .3; } }
-
-/* ---------- Inquiries: the Email me button in the footer (nav Contact lands here) ---------- */
-.foot-inq { scroll-margin-top: 120px; }
-.foot-col .btn { padding: 0 22px; margin: 0 0 12px; color: #18181a; }
-.foot-col .btn:hover { text-decoration: none; }
-
-/* ---------- Responsive ---------- */
-@media (max-width: 899px) {
-  .tl { --mid: 0px; --branch: 0px; margin-top: 40px; padding-bottom: 56px; }
-  .tl-line { left: 21px; top: 8px; bottom: 28px; }
-  .tl-arrow { left: 21px; bottom: 24px; }
-  .tl-heads { display: none; }
-  .band { grid-template-columns: 1fr; padding: 10px 0 18px; }
-  .band-year, .band-side { grid-column: 1 !important; grid-row: auto !important; }
-  .band-year { justify-self: start; position: relative; top: auto; }
-  .band-side { padding: 20px 0 0; gap: 20px; }
-  .band-side:empty { display: none; }
-  .school .ev, .career .ev { flex-direction: row; text-align: left; padding: 0 0 0 66px; }
-  .school .ev-branch, .career .ev-branch { left: 22px; right: auto; width: 34px; transform-origin: 0 50%; }
-  .school .ev::after, .career .ev::after { left: 16px; right: auto; }
-  .js .school .ev { --nudge: 14px; }
-  .career .ev-date::after { content: "  Career"; color: var(--fg-2); }
-  .school .ev-date::after { content: "  School"; color: var(--fg-2); }
-}
-@media (max-width: 899px) {
-  .r-sec { grid-template-columns: 1fr; gap: 16px; }
-}
-/* Mobile QA: 16px body copy, 44px tap targets, contact spacing */
-@media (max-width: 899px) {
-  .ev-org, .job ul, .more-wins, .skills, .win span, .lead-grid div span, .coursework, .paper-contact { font-size: 16px; }
-  .paper-contact a { min-height: 44px; }
-  .btn { font-size: 16px; }
-}
-@media (max-width: 640px) {
-  .section { padding: 92px 0; }
-  .paper { padding: 36px 20px; }
-  .edu-facts, .wins, .lead-grid { grid-template-columns: 1fr; }
-  .more-wins li { flex-direction: column; gap: 2px; }
-  .skills div { grid-template-columns: 1fr; gap: 2px; }
-}
-
-/* ---------- Print: only the resume ---------- */
-@media print {
-  @page { margin: .45in; }
-  :root { --paper: #fff; --paper-ink: #000; --paper-ink-2: #333; }
-  html, body { background: #fff; color: #000; font-size: 10pt; }
-  .nav, .progress, .backdrop, .hero, #hero, #ownerhound, #work, #about, #umass, footer, .resume-head, .tester { display: none !important; }
-  .section { padding: 0; }
-  .path { display: none !important; }
-  .print-resume { display: block !important; }
-  .paper { margin: 0; padding: 0; border-radius: 0; box-shadow: none; animation: none !important; transform: none !important; opacity: 1 !important; }
-  .r-sec { grid-template-columns: 120px 1fr; gap: 16px; padding: 10px 0; break-inside: avoid; }
-  .job + .job { margin-top: 10px; }
-  .job ul { margin-top: 4px; font-size: 9.5pt; }
-  .job li { margin-bottom: 2px; }
-  .win { background: #fff; color: #000; border: 1px solid #000; padding: 8px 10px; }
-  .win b { font-size: 16pt; margin-bottom: 4px; }
-  .win span { color: #000; }
-  .fact { padding: 6px 10px; }
-  .fact b { font-size: 13pt; }
-  a { text-decoration: none; }
-}
-</style>
-<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
+<a class="skip" href="#proof">Skip to the proof</a>
 
-<div class="progress" aria-hidden="true"></div>
-
-<header class="nav nav--pill nav-on-light" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Cole Stepanik, home">cs.</a>
-    <nav class="nav-pill" aria-label="Primary">
-      <a href="#ownerhound">Ownerhound</a>
-      <a href="#work" class="hide-sm">Projects</a>
-      <a href="#about" class="hide-sm">About</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+<header class="open" id="open">
+  <div class="in">
+    <h1>Cole Stepanik</h1>
+    <p class="theme">Private capital markets and alternatives</p>
+    <nav class="acts" aria-label="Contact">
+      <a class="btn" href="resume/Cole-Stepanik-Resume.pdf">Resume</a>
+      <a class="btn quiet" href="mailto:cole_stepanik@student.uml.edu">Email</a>
+      <a class="btn quiet" href="https://www.linkedin.com/in/cole-stepanik/" rel="noopener">LinkedIn</a>
+    </nav>
+    <div class="short">
+      <p>I'm a Finance and Accounting senior at UMass Lowell. I want to work in private capital markets and alternatives, buy side or sell side starting May&nbsp;2027. In January 2027 I start my fellowship at <a href="#queensgiant">QueensGiant</a>, a small New York advisory firm in asset based finance and private credit. From August to December 2026 I interned at <a href="#calls">Anoush Holdings</a>, where I made hundreds of calls to owners for a search fund looking for businesses to buy and run. Before that I was an intern at <a href="#investors">Franklin Templeton</a>, answering calls from investors and asset managers. I passed the SIE, and I'm sitting for the Series 63 in January and the Series 79 after, with sponsorship from QueensGiant.</p>
+      <p>My valuation experience began at Anoush, screening brokered deals. I built on it at the <a href="#valuation">Georgia State Valuation Challenge</a>, working with a team to build and defend comps, precedents, a three-statement model and a DCF.</p>
+      <p>I look for processes I can streamline. I rebuilt 32 years of handwritten notes from <a href="#farm">my family's farm</a> into modern analysis. At Anoush I built <a href="#ownerhound">Ownerhound</a>, a cold calling engine that pulls what's known about each owner into one vault before the call.</p>
+      <p>On campus I'm captain of the <a href="#sales">sales team</a> and <a href="#president">senior class president</a>, and I co-founded a <a href="#club">research club</a>.</p>
+    </div>
+    <nav class="pages" aria-label="Pages">
+      <section><h2>Experience</h2><ul><li><a href="queensgiant.html">QueensGiant</a></li><li><a href="anoush-holdings.html">Anoush Holdings</a></li><li><a href="#investors">Franklin Templeton</a></li></ul></section>
+      <ul><li><a href="projects.html">Projects</a></li><li><a href="competitions.html">Competitions</a></li><li><a href="campus.html">Campus involvement</a></li></ul>
     </nav>
   </div>
+  <button class="still" id="motion" type="button" role="switch" aria-checked="true" aria-label="Background motion" hidden></button>
 </header>
 
-<main id="top">
+<main class="proof" id="proof">
+  <div class="list">
 
-  <!-- ================= HERO (sections/hero) ================= -->
-  <section class="hx" id="hero" aria-labelledby="hx-title">
-    <!-- Hide the text before the first paint so it can be typed in (section.js). Skipped under reduced motion; a fallback timer shows it if the script never runs. -->
-    <script>(function(h){if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;h.classList.add('hx-will-type');setTimeout(function(){if(!h.classList.contains('hx-typing'))h.classList.remove('hx-will-type')},3000)})(document.getElementById('hero'))</script>
-    <div class="hx-grain" aria-hidden="true"></div>
-
-    <div class="hx-inner">
-      <h1 class="hx-title" id="hx-title"><span class="hx-name"><span>Cole</span> <span>Stepanik</span></span><span class="hx-sr"> does the work, then automates it.</span></h1>
-      <div class="hx-sub">
-        <p class="hx-lede">Finance and Accounting senior at UMass Lowell. I cold call business owners for a search fund, so I built the workspace I wanted: Ownerhound.</p>
-        <p class="hx-talk"><span class="hx-talk-k">Let's talk</span> <a class="hx-mail" href="mailto:colestepanik39@gmail.com">colestepanik39@gmail.com</a></p>
-      </div>
-    </div>
-
-    <!-- Photos from competitions and club events. The second group is a copy, so the loop has no seam. -->
-    <div class="hx-band hx-band--photos hx-band--over">
-      <div class="hx-track">
-        <div class="hx-group"><img src="img/hero/band/gimage.webp" width="237" height="420" alt="Cole with fellow students at a business school event" decoding="async"><img src="img/hero/band/g4.webp" width="315" height="420" alt="The UMass Lowell Sales Team at the Medicus sales competition" decoding="async"><img src="img/hero/band/g9.webp" width="630" height="420" alt="Cole and teammates walking through an office in suits" decoding="async"><img src="img/hero/band/g12.webp" width="318" height="420" alt="Cole holding a presentation check at a Manning School of Business event" decoding="async"><img src="img/hero/band/g7.webp" width="315" height="420" alt="Cole and teammates holding award certificates" decoding="async"><img src="img/hero/band/g6.webp" width="560" height="420" alt="Cole with classmates and an industry guest" decoding="async"><img src="img/hero/band/g11.webp" width="630" height="420" alt="Cole in a meeting across the table from a professional" decoding="async"><img src="img/hero/band/g15.webp" width="560" height="420" alt="Group photo at a Manning Leaders Discussion event" decoding="async"><img src="img/hero/band/g8.webp" width="315" height="420" alt="Cole and three teammates holding award certificates" decoding="async"><img src="img/hero/band/g18.webp" width="560" height="420" alt="Cole with classmates on a rooftop under the Citgo sign in Boston" decoding="async"><img src="img/hero/band/g3.webp" width="560" height="420" alt="Cole working on a case in a conference room" decoding="async"><img src="img/hero/band/g14.webp" width="560" height="420" alt="Students and faculty at an awards event" decoding="async"></div>
-        <div class="hx-group" aria-hidden="true"><img src="img/hero/band/gimage.webp" width="237" height="420" alt="" decoding="async"><img src="img/hero/band/g4.webp" width="315" height="420" alt="" decoding="async"><img src="img/hero/band/g9.webp" width="630" height="420" alt="" decoding="async"><img src="img/hero/band/g12.webp" width="318" height="420" alt="" decoding="async"><img src="img/hero/band/g7.webp" width="315" height="420" alt="" decoding="async"><img src="img/hero/band/g6.webp" width="560" height="420" alt="" decoding="async"><img src="img/hero/band/g11.webp" width="630" height="420" alt="" decoding="async"><img src="img/hero/band/g15.webp" width="560" height="420" alt="" decoding="async"><img src="img/hero/band/g8.webp" width="315" height="420" alt="" decoding="async"><img src="img/hero/band/g18.webp" width="560" height="420" alt="" decoding="async"><img src="img/hero/band/g3.webp" width="560" height="420" alt="" decoding="async"><img src="img/hero/band/g14.webp" width="560" height="420" alt="" decoding="async"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FLAGSHIP: OWNERHOUND (sections/ownerhound) ================= -->
-  <section id="ownerhound" class="oh" aria-labelledby="oh-title">
-    <div class="oh-card">
-      <div class="oh-stage">
-        <div class="oh-glow" aria-hidden="true"></div>
-        <div class="oh-phone">
-          <div class="oh-bezel"><div class="oh-screen"><i class="oh-island" aria-hidden="true"></i>
-            <div class="oh-sb" aria-hidden="true"><span>9:41</span><i class="oh-sig"></i><i class="oh-bat"></i></div>
-            <video class="oh-video" muted loop playsinline controls preload="metadata" width="600" height="1298"
-              poster="img/ownerhound/phone-poster-2.webp"
-              aria-label="Ownerhound on a phone, sample data: the home page, how it works, a call card where the owner is confirmed and the call is logged, then three sample companies being verified.">
-              <source src="video/ownerhound/ownerhound-phone-3-sm.mp4" type="video/mp4" media="(max-width: 899px)">
-            <source src="video/ownerhound/ownerhound-phone-3.mp4" type="video/mp4">
-            </video>
-            <button class="oh-play" type="button" hidden aria-label="Play the Ownerhound demo">
-              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
-            </button>
-            <i class="oh-sheen" aria-hidden="true"></i>
-          </div></div>
+  <section aria-labelledby="next"><h2 id="next">Next</h2><ol>
+    <li id="queensgiant">
+      <h3><a href="#queensgiant">Start my fellowship at QueensGiant in January 2027</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <img class="logo tile" src="img/logos/queensgiant.svg" width="72" height="72" alt="">
+          <p class="big">Financial Institutions Group Fellow</p>
+          <p>A small New York advisory firm in asset based finance and private credit. On the sell side, I'll be calling banks and credit unions about software that shows them what's in their loan books.</p>
+          <p class="do"><a class="btn" href="queensgiant.html">What I want to learn</a><a href="https://queensgiant.com/" rel="noopener">queensgiant.com</a></p>
         </div>
-        <div class="oh-under">
-          <span>ownerhound.com, sample data</span>
-          <button class="oh-toggle" type="button" hidden aria-label="Pause the Ownerhound demo">
-            <svg class="oh-i-pause" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M4.5 3h2.2v10H4.5zM9.3 3h2.2v10H9.3z" fill="currentColor"/></svg>
-            <svg class="oh-i-play" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M5 3v10l8-5z" fill="currentColor"/></svg>
-          </button>
+      </div></div>
+    </li>
+    <li id="recruiting">
+      <h3><a href="#recruiting">Recruiting for full time, May 2027</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <p class="big">Questions?</p>
+          <p>I'm looking for a full-time role in private capital markets and alternatives, buy side or sell side starting May 2027. Email is the best way to reach me.</p>
+          <ul class="ways">
+            <li><a href="mailto:cole_stepanik@student.uml.edu">cole_stepanik@student.uml.edu</a><button class="copy" type="button" data-copy="cole_stepanik@student.uml.edu" aria-label="Copy email address">Copy</button></li>
+            <li><a href="https://www.linkedin.com/in/cole-stepanik" rel="noopener">linkedin.com/in/cole-stepanik</a></li>
+          </ul>
+          <p class="do"><a class="btn" href="resume/Cole-Stepanik-Resume.pdf">Resume</a></p>
         </div>
-      </div>
+      </div></div>
+    </li>
+  </ol>
+  <p class="exams">Sitting for the Series 63 and Series 79 <small>(sponsored by QueensGiant)</small></p></section>
 
-      <div class="oh-copy">
-        <div class="oh-pills"><span class="oh-pill">Flagship</span><span class="oh-pill oh-pill-on"><i class="oh-live" aria-hidden="true"></i>Live</span></div>
-        <div class="oh-title">
-          <img src="img/ownerhound/wolf.svg" width="64" height="64" alt="">
-          <h2 id="oh-title">Ownerhound</h2>
+  <section aria-labelledby="now"><h2 id="now">Now</h2><ol>
+    <li id="sales">
+      <h3><a href="#sales">Captain of the sales team</a></h3>
+      <div class="check"><div class="card">
+        <figure><img src="img/photos/gallery/gimage-crop-sm.webp" width="1000" height="750" alt="Seven people in front of a sales competition backdrop" loading="lazy"><figcaption>NISC, the Northeast Intercollegiate Sales Competition, 2025</figcaption></figure>
+        <div class="say">
+          <p>I coached the team at NISC 2026, where four of our members made the second round. About 100 of more than 400 students advanced.</p>
+          <p class="do"><a class="btn" href="competitions.html">See the competitions</a></p>
         </div>
-        <p class="oh-line">A cold call workspace, <em>built by a cold caller.</em></p>
-        <ul class="oh-facts">
-          <li><strong>Verified before you dial.</strong> Phones, owners, licenses and entities checked against the company's own site and state records.</li>
-          <li><strong>One screen per call.</strong> Owner, number, checks and the outcome on a single call card.</li>
-          <li><strong>Built from the phone.</strong> I make owner calls every week for a search fund, so I built the tool I could not buy.</li>
-        </ul>
-        <ul class="oh-tags" aria-label="Built with"><li>Claude Code</li><li>Next.js</li><li>Supabase</li><li>Python</li><li>Vercel</li><li>Google Cloud</li></ul>
-        <div class="oh-actions">
-          <a class="oh-btn" href="https://ownerhound.com" target="_blank" rel="noopener">Visit ownerhound.com
-            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a class="oh-btn oh-btn-ghost" href="https://app.ownerhound.com/demo" target="_blank" rel="noopener">Try the live demo
-            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+      </div></div>
+    </li>
+    <li id="club">
+      <h3><a href="#club">Run a capital markets research club I co-founded</a></h3>
+      <div class="check"><div class="card">
+        <figure><img src="img/photos/gallery/g16-crop.webp" width="2000" height="758" alt="A line of people in a classroom in front of a slide with both organizations' names" loading="lazy"><figcaption>With Franklin Templeton</figcaption></figure>
+        <div class="say">
+          <p class="where"><strong>Commonwealth Capital Research</strong><span>Co-Founder and Co-President, January 2025 to present</span></p>
+          <p>Three of us started it. It's now 20+ members on five sector teams.</p>
+          <p class="do"><a class="btn" href="commonwealth-capital-research.html">About the club</a><a href="https://commonwealthcapitalresearch.com/" rel="noopener">The club's site</a></p>
         </div>
-      </div>
-    </div>
-  </section>
+      </div></div>
+    </li>
+    <li id="president">
+      <h3><a href="#president">Senior Class President, Class of '27</a></h3>
+      <div class="check"><div class="card">
+        <figure><img src="img/photos/gallery/g9.webp" width="1600" height="1067" alt="Four people walking down a hallway" loading="lazy"><figcaption>My officer team</figcaption></figure>
+        <div class="say">
+          <p>I was elected president of a class of about&nbsp;2,500. So far we've had a night at the UMass Club in Boston and a senior skate night.</p>
+          <p class="do"><a class="btn" href="campus.html#president">More from campus</a></p>
+        </div>
+      </div></div>
+    </li>
+    <li id="board">
+      <h3><a href="#board">Sit on the board of our accounting society and AI club</a></h3>
+      <div class="check"><div class="card">
+        <figure><img src="aim-roof.webp" width="1400" height="620" alt="Group outdoors on a roof deck with Boston behind them" loading="lazy"><figcaption>AI club site visit to WHOOP</figcaption></figure>
+        <div class="say">
+          <p class="where"><strong>Accounting Society</strong><span>Communications Chair, February 2025 to present</span></p>
+          <p>I run its email, social posts and event announcements.</p>
+          <p class="where"><strong>AI Multidisciplinary Society</strong><span>Finance Chair, 2026 to present</span></p>
+          <p>AIM brings students from every major to AI through workshops, speakers and group projects. I look after its finances.</p>
+          <p class="do"><a class="btn" href="campus.html#aim">See both roles</a><a href="https://www.uml.edu/news/stories/2026/ai-multidisciplinary-society.aspx" rel="noopener">The AI club in UML News</a></p>
+        </div>
+      </div></div>
+    </li>
+  </ol></section>
 
-  <!-- ================= SKILLS AND SIDE PROJECTS (sections/work) ================= -->
-  <section class="wk" id="work" aria-labelledby="wk-title">
-    <div class="wk-wrap">
-      <header class="wk-head">
-        <p class="wk-eyebrow">Skills and side projects</p>
-        <h2 class="wk-title" id="wk-title"><span class="wk-t1">Tools I Built</span> <span class="wk-t2">and Use.</span></h2>
-        <p class="wk-lede">Smaller tools for my own work, running every day. The 2nd Brain comes with a setup guide so you can build your own.</p>
-      </header>
-
-      <ol class="wk-grid">
-        <li class="wk-tile wk-feature" id="second-brain" data-wk-swap data-wk-graph>
-          <div class="wk-media">
-            <img class="wk-img wk-img-a" src="img/work/brain-a-sm.webp" srcset="img/work/brain-a-sm.webp 800w, img/work/brain-a.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 700px" width="1600" height="1000" alt="The Build your own 2nd Brain guide, opening view with Obsidian, Claude and ChatGPT." loading="lazy" decoding="async">
-            <img class="wk-img wk-img-b" src="img/work/brain-b-sm.webp" srcset="img/work/brain-b-sm.webp 800w, img/work/brain-b.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 700px" width="1600" height="1000" alt="Phase 1 of the 2nd Brain guide, Build the vault, next to the assistant picker." loading="lazy" decoding="async">
-            <button class="wk-swap" type="button" aria-pressed="false" aria-label="Show the second image for 2nd Brain"><span class="wk-dots" aria-hidden="true"><i></i><i></i></span></button>
+  <section aria-labelledby="done"><h2 id="done">Done</h2><ol>
+    <li id="calls">
+      <h3><a href="#calls">Hundreds of calls and <span class="nb">first-pass</span> diligence for Anoush Holdings</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <img class="logo" src="img/logos/anoush-white.webp" width="480" height="255" alt="">
+          <p class="where"><strong>Sourcing and Diligence, lead intern</strong><span>Buy side, August to December 2026</span></p>
+          <p>I made hundreds of calls to owners for a search fund looking for businesses to buy and run. I also kept a CRM of about 350 targets and did first-pass screens of brokered deals.</p>
+          <div class="bits">
+            <div><h4>What owners told me</h4><p>Most were close to retirement and already hearing from private equity. They didn't want a long process, or a stranger taking over what they built.</p></div>
+            <div><h4>What we passed on</h4><p>Companies that were too small, too big or too spread out, and ones with only project or install revenue.</p></div>
+            <div><h4>Training</h4><p>I trained the new interns: who the owners are, what they usually say and what to say back.</p></div>
           </div>
-          <div class="wk-copy">
-            <div class="wk-meta"><span class="wk-pill wk-on">Live, daily use</span><span class="wk-n" aria-hidden="true">01</span></div>
-            <h3 class="wk-h3">2nd Brain</h3>
-            <p class="wk-body">A personal operating system. An Obsidian vault holds my priorities, decision rules, people and projects. Claude skills read it at the start of every session, make calls the way I would, and write back what they learned.</p>
-            <ul class="wk-points">
-              <li><svg class="wk-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Loads only the context a task touches</li>
-              <li><svg class="wk-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Ranked priorities and triage rules in my own words</li>
-              <li><svg class="wk-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Synced through Google Drive, so it works from my phone too</li>
-            </ul>
-            <div class="wk-foot">
-              <ul class="wk-tags" aria-label="Built with"><li>Claude</li><li>Skills</li><li>Obsidian</li><li>Google Drive</li></ul>
-              <a class="wk-link" href="brain.html">Build your own, step by step<svg class="wk-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-            </div>
-          </div>
-        </li>
-        <li class="wk-tile wk-feature wk-flip" id="ccr-research-pipeline" data-wk-swap>
-          <div class="wk-media">
-            <img class="wk-img wk-img-a" src="img/work/ccr-a-sm.webp" srcset="img/work/ccr-a-sm.webp 800w, img/work/ccr-a.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 700px" width="1600" height="1000" alt="First page of a Commonwealth Capital Research article, The Chips That Finance Themselves." loading="lazy" decoding="async">
-            <img class="wk-img wk-img-b" src="img/work/ccr-c-sm.webp" srcset="img/work/ccr-c-sm.webp 800w, img/work/ccr-c.webp 1600w" sizes="(max-width: 760px) calc(100vw - 32px), 700px" width="1600" height="1000" alt="First page of another Commonwealth Capital Research article, From Subs to Stocks, by analyst Neel Phansalkar." loading="lazy" decoding="async">
-            <button class="wk-swap" type="button" aria-pressed="false" aria-label="Show the second image for CCR Research Pipeline"><span class="wk-dots" aria-hidden="true"><i></i><i></i></span></button>
-          </div>
-          <div class="wk-copy">
-            <div class="wk-meta"><span class="wk-pill">Live</span><span class="wk-n" aria-hidden="true">02</span></div>
-            <h3 class="wk-h3">CCR Research Pipeline</h3>
-            <p class="wk-stat">2<small>Claude skills</small></p>
-            <p class="wk-body">One deep-learns a finance topic into a research pack and talking points. The other writes and lays out a finished 700 to 1,100 word newsletter article for Commonwealth Capital Research.</p>
-            <div class="wk-foot">
-              <ul class="wk-tags" aria-label="Built with"><li>Claude skills</li><li>PDF</li></ul>
-            </div>
-          </div>
-        </li>
-      </ol>
-    </div>
-
-  </section>
-
-  <!-- ================= ABOUT (sections/about) ================= -->
-  <section id="about" class="ab" aria-labelledby="ab-title">
-    <div class="ab-stage">
-      <h2 class="ab-word" id="ab-title">About</h2>
-      <figure class="ab-figure">
-        <!-- Placeholder until img/about/cole-suit-cutout.webp exists; section.js hides it once the photo loads -->
-        <svg class="ab-ph" viewBox="0 0 400 760" role="img" aria-label="Placeholder silhouette, photo coming soon">
-          <defs>
-            <linearGradient id="ab-ph-fill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#4a4a52"/>
-              <stop offset=".55" stop-color="#2a2a30"/>
-              <stop offset="1" stop-color="#18181b"/>
-            </linearGradient>
-          </defs>
-          <g fill="url(#ab-ph-fill)" stroke="rgb(255 255 255 / .28)" stroke-width="2" stroke-dasharray="7 7">
-            <path d="M172 176 C138 188 96 196 72 220 C48 244 42 292 40 344 L30 560 C28 602 34 642 44 684 L58 760 L342 760 L356 684 C366 642 372 602 370 560 L360 344 C358 292 352 244 328 220 C304 196 262 188 228 176 Z"/>
-            <ellipse cx="200" cy="96" rx="54" ry="66"/>
-          </g>
-          <path d="M176 182 L200 300 L224 182 Z" fill="#5a5a62"/>
-          <path d="M194 194 L206 194 L212 282 L200 304 L188 282 Z" fill="#1c1c20"/>
-          <path d="M168 180 L200 318 M232 180 L200 318" stroke="#1a1a1e" stroke-width="3" fill="none"/>
-          <text x="200" y="440" text-anchor="middle" class="ab-ph-label">PHOTO SLOT</text>
-          <text x="200" y="466" text-anchor="middle" class="ab-ph-label ab-ph-label--sub">cole-suit-cutout.webp</text>
-        </svg>
-        <picture>
-          <source media="(max-width: 700px)" srcset="img/about/cole-suit-cutout-sm.webp">
-          <img class="ab-photo" src="img/about/cole-suit-cutout.webp" alt="Cole Stepanik in a suit" decoding="async" loading="lazy">
-        </picture>
-      </figure>
-    </div>
-
-    <!-- DRAFT copy, awaiting Cole's approval (see sections/about/NOTES.md) -->
-    <div class="ab-body">
-      <div class="ab-left">
-        <p class="ab-lead">Raised on a farm. Pursuing <em>finance.</em></p>
-        <!-- Massachusetts, traced from Cole's reference outline; the towns are placed by a lon/lat fit to six landmarks on it -->
-        <svg class="ab-map" viewBox="40 145 535 322" role="img" aria-label="Map of Massachusetts marking Agawam, Lowell and Boston">
-          <g class="ab-ma">
-            <path d="M88 182 L363 190 L375 182 L388 172 L396 168 L398 163 L408 160 L416 158 L426 162 L433 158 L437 163 L432 170 L438 178 L437 185 L444 190 L443 197 L452 200 L458 196 L466 198 L465 205 L455 208 L445 207 L440 212 L428 218 L426 224 L420 228 L418 236 L410 240 L412 246 L404 250 L410 258 L402 264 L410 268 L415 270 L420 262 L425 268 L434 272 L444 280 L448 290 L455 300 L458 306 L460 312 L466 316 L458 322 L462 328 L468 335 L472 348 L480 357 L492 362 L505 365 L512 365 L520 360 L532 354 L538 345 L540 335 L543 326 L538 316 L528 308 L520 304 L515 300 L522 298 L532 300 L542 305 L550 318 L555 330 L558 342 L560 355 L561 368 L556 372 L548 375 L535 378 L520 380 L505 383 L495 385 L488 390 L480 388 L472 390 L466 386 L462 368 L455 372 L450 376 L440 380 L432 378 L425 385 L415 388 L408 395 L400 398 L395 403 L390 400 L382 408 L378 412 L380 393 L382 375 L390 356 L381 362 L372 368 L365 362 L358 352 L355 340 L352 318 L295 314 L185 311 L160 312 L156 316 L151 312 L60 302 L52 298 Z"/>
-            <path d="M432 437 L440 430 L455 425 L465 415 L472 418 L470 428 L460 435 L445 440 Z"/>
-            <path d="M478 422 L486 425 L484 432 L478 430 Z"/>
-            <path d="M518 446 L530 442 L540 438 L546 428 L550 438 L558 445 L560 452 L548 453 L530 452 Z"/>
-            <path d="M550 378 L553 380 L551 396 L549 395 Z"/>
-          </g>
-          <g class="ab-pin" style="--d:0s"><circle class="ab-ring" cx="177" cy="300" r="8"/><circle cx="177" cy="300" r="3.6"/><text x="177" y="285" text-anchor="middle">Agawam</text></g>
-          <g class="ab-pin" style="--d:.6s"><circle class="ab-ring" cx="364" cy="202" r="8"/><circle cx="364" cy="202" r="3.6"/><text x="350" y="207" text-anchor="end">Lowell</text></g>
-          <g class="ab-pin" style="--d:1.2s"><circle class="ab-ring" cx="400" cy="250" r="8"/><circle cx="400" cy="250" r="3.6"/><text x="386" y="255" text-anchor="end">Boston</text></g>
-        </svg>
-      </div>
-      <div class="ab-text">
-        <p>I grew up on my family's farm in Agawam, Massachusetts. Now I study Finance and Accounting at UMass Lowell and graduate in May 2027. I co-founded Commonwealth Capital Research, serve as Senior Class President, and captain the Intercollegiate Sales Team.</p>
-        <p>I also build AI tools. My flagship is <a href="https://ownerhound.com" target="_blank" rel="noopener">Ownerhound</a>. Away from work it is rugby, powerlifting, and snowboarding.</p>
-        <dl class="ab-facts">
-          <div><dt>Home</dt><dd>Agawam, MA</dd></div>
-          <div><dt>School</dt><dd>UMass Lowell, May 2027</dd></div>
-          <div><dt>Building</dt><dd>Ownerhound</dd></div>
-          <div><dt>Off the clock</dt><dd>Rugby, powerlifting, snowboarding</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= UMASS LOWELL (sections/umass) ================= -->
-  <section id="umass" class="um" aria-labelledby="um-title">
-    <!-- Riverhawk watermark: white mark, faded to about 6% and masked into black at top and bottom -->
-    <div class="um-bg" aria-hidden="true">
-      <img class="um-hawk" src="img/umass/riverhawk-watermark.webp" alt="" width="992" height="654" decoding="async" loading="lazy">
-    </div>
-
-    <!-- DRAFT copy, awaiting Cole's approval (see sections/umass/NOTES.md) -->
-    <header class="um-head">
-      <p class="um-eyebrow"><span>Manning School of Business</span><span>Class of 2027</span></p>
-      <h2 class="um-title" id="um-title"><span>My time at</span> <em>UMass Lowell</em></h2>
-      <p class="um-intro">Finance and Accounting, graduating May 2027. Outside class, these are the clubs where I spent most of my time, and the roles I took on in each.</p>
-    </header>
-
-    <!-- Links: an <a> with no href renders as plain text. Add href="https://..." to a card's name link and the whole card becomes clickable (section.js opens external links in a new tab). -->
-    <div class="um-grid">
-      <article class="um-card um-card--feature" style="--i: 0">
-        <div class="um-logo"><img src="img/umass/aim.webp" alt="" width="760" height="243" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <p class="um-tag">Featured</p>
-          <h3 class="um-name"><a>AI Multidisciplinary Society</a></h3>
-          <p class="um-role">Finance Chair</p>
-          <p class="um-when">2026</p>
-          <p class="um-note">Mixed teams of students from every major building real AI projects, like AIM Flow and Coal2Core.</p>
+          <p class="do"><a class="btn" href="anoush-holdings.html">More about Anoush</a><a href="https://anoushholdings.com/" rel="noopener">anoushholdings.com</a></p>
         </div>
-        <a class="um-cta" href="https://www.aimsociety.org/projects">Visit AIM <span class="um-cta-sub">aimsociety.org</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </article>
-
-      <article class="um-card" style="--i: 1; --s: .7">
-        <div class="um-logo"><img src="img/umass/ccr.webp" alt="" width="360" height="156" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <h3 class="um-name"><a>Commonwealth Capital Research</a></h3>
-          <p class="um-role">Co-Founder and President</p>
-          <p class="um-when">Since Jan 2025</p>
-          <p class="um-note">Student investment research group, 20+ members.</p>
+      </div></div>
+    </li>
+    <li id="valuation">
+      <h3><a href="#valuation">Valued a private contractor with a team</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <img class="logo tile" src="img/logos/georgia-state-tile.webp" width="361" height="361" alt="">
+          <p class="big">What would a typical buyer pay?</p>
+          <p class="where"><strong>Valuation Challenge, Georgia State University</strong><span>September to October 2026</span></p>
+          <p>We anchored on a discounted cash flow and checked it against sales of similar private companies. I built the comps, precedents and sensitivities. Teammates built the three-statement model and DCF.</p>
+          <p class="do"><a class="btn" href="competitions.html#valuation">How we valued it</a></p>
         </div>
-        <span class="um-go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </article>
-
-      <article class="um-card" style="--i: 2">
-        <div class="um-logo"><img src="img/umass/seniors.webp" alt="" width="300" height="286" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <h3 class="um-name"><a>UMass Lowell Seniors</a></h3>
-          <p class="um-role">Senior Class President</p>
-          <p class="um-when">Class of 2027, elected spring 2026</p>
-        </div>
-        <span class="um-go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </article>
-
-      <article class="um-card" style="--i: 3">
-        <div class="um-logo"><img src="img/umass/sales-team.webp" alt="" width="373" height="300" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <h3 class="um-name"><a>Intercollegiate Sales Team</a></h3>
-          <p class="um-role">Captain</p>
-          <p class="um-when">Member Oct 2025, Captain spring 2026</p>
-          <p class="um-note">1st place at the Pfizer, Medicus and ALKU sales competitions.</p>
-        </div>
-        <span class="um-go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </article>
-
-      <article class="um-card" style="--i: 4; --w: 270px">
-        <div class="um-logo"><img src="img/umass/accounting-society-2.webp" alt="" width="436" height="169" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <h3 class="um-name"><a>Accounting Society</a></h3>
-          <p class="um-role">Communications Chair</p>
-          <p class="um-when">Since Feb 2025</p>
-        </div>
-        <span class="um-go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </article>
-
-      <article class="um-card" style="--i: 5">
-        <div class="um-logo"><img src="img/umass/umlfs.webp" alt="" width="480" height="166" decoding="async" loading="lazy"></div>
-        <div class="um-meta">
-          <h3 class="um-name"><a>UML Finance Society</a></h3>
-          <p class="um-role">Treasurer</p>
-          <p class="um-when">2024</p>
-        </div>
-        <span class="um-go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </article>
-    </div>
-  </section>
-
-  <!-- ================= RESUME ================= -->
-  <section class="section" id="resume" aria-labelledby="resume-title" style="padding-top:32px" data-scene="2">
-    <div class="wrap">
-      <div class="resume-head">
-        <div>
-          <h2 class="h2" id="resume-title" data-reveal>Resume</h2>
-          <p class="lede" data-reveal style="--i:1">School and career, year by year.</p>
-        </div>
-        <a class="btn" href="resume/Cole-Stepanik-Resume.pdf" target="_blank" rel="noopener" data-reveal style="--i:2"><i class="ph ph-file-arrow-down" aria-hidden="true"></i>Full resume (PDF)</a>
-      </div>
-
-      <div class="tl" id="timeline">
-        <div class="tl-line" aria-hidden="true"><span></span></div>
-        <div class="tl-heads" aria-hidden="true"><span>School</span><span></span><span>Career</span></div>
-        <div class="band">
-          <div class="band-year" data-reveal><span>2023-2024</span></div>
-          <ol class="band-side school" aria-label="School, 2023-2024">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/uml-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Fall 2023</span><b>Started at UMass Lowell</b><span class="ev-org">Manning School of Business</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:1">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/umlfs-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">2024</span><b>Treasurer</b><span class="ev-org">Finance Society</span></div>
-            </li>
-          </ol>
-          <ol class="band-side career" aria-label="Career, 2023-2024">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo icon"><i class="ph ph-barn" aria-hidden="true"></i></span>
-              <div class="ev-txt"><span class="ev-date">Seasonal</span><b>Accountant and farmhand</b><span class="ev-org">Richard Stepanik Farms</span></div>
-            </li>
-          </ol>
-        </div>
-        <div class="band">
-          <div class="band-year" data-reveal><span>2025</span></div>
-          <ol class="band-side school" aria-label="School, 2025">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/ccr-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Jan 2025</span><b>Co-Founder and President</b><span class="ev-org">Commonwealth Capital Research</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:1">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/acct-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Feb 2025</span><b>Communications Chair</b><span class="ev-org">Accounting Society</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:2">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/sales-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Oct 2025 to Spring 2026</span><b>Member, then Captain</b><span class="ev-org">Intercollegiate Sales Team</span></div>
-            </li>
-          </ol>
-          <ol class="band-side career" aria-label="Career, 2025">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo fill"><img src="img/logos/franklin-tile.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Jun 2025</span><b>Investor Services Intern</b><span class="ev-org">Franklin Templeton</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:1">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/bloomberg-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">2025</span><b>Bloomberg Trading Challenge</b><span class="ev-org">+15% on $1M simulated</span></div>
-            </li>
-          </ol>
-        </div>
-        <div class="band">
-          <div class="band-year" data-reveal><span>2026</span></div>
-          <ol class="band-side school" aria-label="School, 2026">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/seniors-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Spring 2026</span><b>Senior Class President</b><span class="ev-org">UMass Lowell Class of 2027</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:1">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/aim-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">2026</span><b>Finance Chair</b><span class="ev-org">AI Multidisciplinary Society</span></div>
-            </li>
-          </ol>
-          <ol class="band-side career" aria-label="Career, 2026">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo icon"><i class="ph ph-seal-check" aria-hidden="true"></i></span>
-              <div class="ev-txt"><span class="ev-date">Summer 2026</span><b>Passed the FINRA SIE</b><span class="ev-org">Securities Industry Essentials</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:1">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/anoush-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">Summer 2026</span><b>Sourcing and Diligence</b><span class="ev-org">Anoush Holdings</span></div>
-            </li>
-            <li class="ev" data-reveal style="--i:2">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo icon"><i class="ph ph-presentation-chart" aria-hidden="true"></i></span>
-              <div class="ev-txt"><span class="ev-date">Fall 2026</span><b>Valuation Challenge</b><span class="ev-org">Georgia State University</span></div>
-            </li>
-          </ol>
-        </div>
-        <div class="band">
-          <div class="band-year" data-reveal><span>2027</span></div>
-          <ol class="band-side school" aria-label="School, 2027">
-            <li class="ev" data-reveal style="--i:0">
-              <span class="ev-branch" aria-hidden="true"></span><span class="ev-logo"><img src="img/logos/uml-white.webp" alt=""></span>
-              <div class="ev-txt"><span class="ev-date">May 2027</span><b>Graduating</b><span class="ev-org">BBA, Finance and Accounting</span></div>
-            </li>
-          </ol>
-          <ol class="band-side career" aria-label="Career, 2027"></ol>
-        </div>
-        <div class="tl-arrow" aria-hidden="true" data-reveal></div>
-      </div>
-
-      <!-- The full resume stays in the page for search engines, AI crawlers, and the PDF button. It only shows when printed. -->
-      <div class="print-resume">
-      <div class="paper" itemscope itemtype="https://schema.org/Person">
-        <div class="paper-top">
-          <h3 itemprop="name">Cole Stepanik</h3>
-          <div class="paper-contact">
-            <a href="mailto:colestepanik39@gmail.com" itemprop="email"><i class="ph ph-envelope-simple" aria-hidden="true"></i>colestepanik39@gmail.com</a>
-            <a href="https://www.linkedin.com/in/cole-stepanik" itemprop="sameAs" rel="me"><i class="ph ph-linkedin-logo" aria-hidden="true"></i>linkedin.com/in/cole-stepanik</a>
-            <span itemprop="homeLocation"><i class="ph ph-map-pin" aria-hidden="true"></i>Massachusetts</span>
+      </div></div>
+    </li>
+    <li id="investors">
+      <h3><a href="#investors">Worked in investor services at Franklin Templeton</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <img class="logo tile" src="img/logos/franklin-tile.webp" width="176" height="176" alt="">
+          <p class="where"><strong>Investor Services Intern</strong><span>June 2025 to July 2026</span></p>
+          <p>I answered calls from investors and asset managers. About half were transactions. The rest were account changes, tax withholding, estates and 529 plans. I also reconciled portfolios.</p>
+          <div class="bits">
+            <div><h4>Who called</h4><p>I learned the most from asset managers. They talked fast and needed everything at once. Then the next call could be an <span class="nb">80-year-old</span> checking on a retirement account, so I had to change how I talked every time.</p></div>
+            <div><h4>Checks</h4><p>I flagged checks that didn't match the client's handwriting and passed them to my supervisors.</p></div>
           </div>
         </div>
-
-        <div class="r-sec">
-          <h4 class="r-label">Education</h4>
-          <div class="job" itemprop="alumniOf" itemscope itemtype="https://schema.org/CollegeOrUniversity">
-            <div class="job-top"><strong itemprop="name">University of Massachusetts Lowell, Manning School of Business</strong><span class="when">Expected May 2027</span></div>
-            <div class="role">Bachelor of Business Administration, Finance and Accounting (dual concentration), Honors College</div>
-            <div class="edu-facts">
-              <div class="fact"><b>3.65</b><span>GPA</span></div>
-              <div class="fact"><b>SIE</b><span>FINRA, passed summer 2026</span></div>
-              <div class="fact"><b>Dean's List</b><span>2023 to 2025, Chancellor's List 2026</span></div>
-            </div>
-            <p class="coursework">Coursework: Corporate Finance, Financial Statement Analysis, Investment and Portfolio Analysis, Financial Derivatives, Federal Income Taxes, Accounting Information Systems</p>
-          </div>
+      </div></div>
+    </li>
+    <li id="ownerhound">
+      <h3><a href="#ownerhound">Built a cold call tool to streamline my workflow at Anoush</a></h3>
+      <div class="check"><div class="card">
+        <figure><div class="clip"><video src="video/ownerhound/ownerhound-phone-3-sm.mp4" poster="clip-poster.webp" width="420" height="908" muted loop playsinline controls preload="none" aria-label="Ownerhound on a phone with sample data: a spreadsheet goes in, each company is checked, and a call card comes up"></video><button type="button" hidden aria-label="Play the clip"></button></div><figcaption>Sample data</figcaption></figure>
+        <div class="say">
+          <p>Every call meant clicking through tabs in Excel and looking the company up first. Ownerhound puts all of it on one screen. I'm the only one who's used it, on hundreds of companies.</p>
+          <p class="do"><a class="btn" href="https://app.ownerhound.com/demo" rel="noopener">Try the demo</a><a href="ownerhound.html">About it</a></p>
         </div>
-
-        <div class="r-sec">
-          <h4 class="r-label">Experience</h4>
-          <div>
-            <div class="job">
-              <div class="job-top"><span><strong>Anoush Holdings, Cambridge, MA</strong><span class="role-inline">Sourcing and Diligence</span></span><span class="when">Summer 2026 to Present</span></div>
-              <ul>
-                <li>Run proprietary outbound sourcing to owners of lower middle market businesses: cold calling, gatekeeper navigation, and owner qualification</li>
-                <li>Maintain a CRM of about 350 target companies and manage follow-up and seller-facing materials</li>
-                <li>Write first-pass screens of brokered CIMs against the fund's acquisition criteria</li>
-                <li>Interview, train, and oversee incoming sourcing interns</li>
-              </ul>
-            </div>
-            <div class="job">
-              <div class="job-top"><strong>Commonwealth Capital Research, UMass Lowell</strong><span class="when">January 2025 to Present</span></div>
-              <div class="role">Co-Founder and President</div>
-              <ul>
-                <li>Co-founded and scaled a student-led investment research organization to 20+ members targeting investment banking, private equity, and corporate development</li>
-                <li>Lead five sector teams (TMT, FIG, Healthcare, Industrials, Consumer) publishing research on M&amp;A and PE deal flow using the Bloomberg Terminal</li>
-                <li>Secured speakers from IB, PE, asset management, and corporate development to expand member exposure and networks</li>
-              </ul>
-            </div>
-            <div class="job">
-              <div class="job-top"><strong>Franklin Templeton, Boston, MA</strong><span class="when">June 2025 to 2026</span></div>
-              <div class="role">Investor Services Intern</div>
-              <ul>
-                <li>Processed high-volume mutual fund and shareholder transactions across multiple asset classes in SAP/ERP systems under FINRA and SEC requirements</li>
-                <li>Managed trust and estate account workflows to legal, compliance, and internal audit standards</li>
-                <li>Performed portfolio reconciliations and resolved complex client and financial-advisor account inquiries</li>
-              </ul>
-            </div>
-            <div class="job">
-              <div class="job-top"><strong>Richard Stepanik Farms, Agawam, MA</strong><span class="when">Seasonal</span></div>
-              <div class="role">Accountant and Farmhand (family business)</div>
-              <ul>
-                <li>Ran variance analysis and multi-year P&amp;L review to find operating inefficiencies and align budget forecasts with seasonal revenue cycles</li>
-              </ul>
-            </div>
-          </div>
+      </div></div>
+    </li>
+    <li id="competitions">
+      <h3><a href="#competitions">Took first place in <u>3 of 6 competitions</u> in the past 2 years</a></h3>
+      <div class="check"><div class="card">
+        <figure class="collage"><div><img src="img/photos/gallery/g12-sm.webp" style="--ar:.7575" width="606" height="800" alt="Cole holding an oversized first place check" loading="lazy"><img src="img/photos/gallery/g4-sm.webp" style="--ar:.75" width="600" height="800" alt="The team in front of a Medicus welcome screen" loading="lazy"><img src="img/photos/gallery/g8-sm.webp" style="--ar:.75" width="600" height="800" alt="Four people holding framed award certificates" loading="lazy"></div><div><img src="img/photos/gallery/g11-sm.webp" style="--ar:1.501" width="800" height="533" alt="Two people in a client meeting role play across a table" loading="lazy"><img src="img/photos/gallery/gimage-crop-sm.webp" style="--ar:1.3333" width="1000" height="750" alt="Seven people in front of a sales competition backdrop" loading="lazy"></div><figcaption>Manning, Medicus, Love's and NISC</figcaption></figure>
+        <div class="say">
+          <p>First at the Manning Sales Challenge, Medicus and ALKU.</p>
+          <p class="do"><a class="btn" href="competitions.html">See all 6</a><a href="https://www.uml.edu/news/stories/2026/manning-school-hosts-competitive-sales-challenge.aspx" rel="noopener">The Manning win in UML News</a></p>
         </div>
-
-        <div class="r-sec">
-          <h4 class="r-label">Leadership</h4>
-          <div class="lead-grid">
-            <div><b>Senior Class President</b><span>UMass Lowell Class of 2027, elected, 2026 to Present</span></div>
-            <div><b>Captain</b><span>Intercollegiate Sales Team, Spring 2026 to Present (member since October 2025)</span></div>
-            <div><b>Finance Chair</b><span>AI Multidisciplinary Society (AIM), 2026 to Present</span></div>
-            <div><b>Communications Chair</b><span>Accounting Society, 2025 to Present</span></div>
-          </div>
+      </div></div>
+    </li>
+    <li id="farm">
+      <h3><a href="#farm">Digitized 32 years of my family farm's notes</a></h3>
+      <div class="check"><div class="card">
+        <figure class="farm"><div class="farm-stage" data-farm-map role="img" aria-label="An aerial photo of the farm laid over the shape of its land, turning slowly"></div></figure>
+        <div class="say">
+          <p class="big">32 years of notebooks</p>
+          <p>My dad has kept one every season. I rebuilt them into modern analysis to see what things cost and where the farm stands.</p>
+          <p class="do"><a class="btn" href="stepanik-farms.html">See the farm</a></p>
         </div>
-
-        <div class="r-sec">
-          <h4 class="r-label">Competitions</h4>
-          <div>
-            <div class="wins">
-              <div class="win"><b>1st</b><span>UML Manning Sales Challenge (Pfizer), ~35 competitors</span></div>
-              <div class="win"><b>1st</b><span>ALKU Sales Challenge, B2B staffing role-play</span></div>
-              <div class="win"><b>1st</b><span>Medicus Sales Competition, ~20 competitors</span></div>
-            </div>
-            <ul class="more-wins">
-              <li><span>CSI Invitational, Oklahoma City, factoring and fuel-financing pitch, ~45 competitors</span><span>4th Place</span></li>
-              <li><span>Northeast Intercollegiate Sales Competition, B2B analytics pitch, ~80 competitors</span><span>Top 5</span></li>
-              <li><span>Georgia State University Valuation Challenge: comparable companies, precedent transactions, sensitivity analysis and the final deck for a Texas Gulf Coast EPC contractor</span><span>Fall 2026</span></li>
-            </ul>
-          </div>
+      </div></div>
+    </li>
+    <li id="brain">
+      <h3><a href="#brain">Built a 2nd Brain that all my AI tools share</a></h3>
+      <div class="check"><div class="card">
+        <div class="say">
+          <p class="big">The problem with AI and context</p>
+          <p class="ask">Say you ask: <em>“Find the last time I talked to John and what we talked about.”</em></p>
+          <div class="bits"><div><h4>The problems with this <small>High token</small></h4>
+            <ul class="lines"><li>Has to look through all past chats</li><li>Emails have to be pulled through connectors</li><li>Memory fades between chats and projects</li></ul></div></div>
+          <img class="logo" src="brain-logo.svg" width="128" height="128" alt="">
+          <p class="big">One vault they all read</p>
+          <p>A model loads a small core of my notes first, then only the ones a task needs. That saves tokens, and it remembers from one chat to the next.</p>
+          <p class="lure">Want to make your AI smarter?</p>
+          <p class="do"><a class="btn" href="brain.html">Build your own</a></p>
         </div>
+      </div></div>
+    </li>
+  </ol></section>
 
-        <div class="r-sec">
-          <h4 class="r-label">Skills</h4>
-          <dl class="skills">
-            <div><dt>AI</dt><dd>Claude, Claude Code, Claude API, agent and skill design, scheduled automations, Lovable</dd></div>
-            <div><dt>Finance</dt><dd>Excel (VBA, PivotTables, lookups), Bloomberg Terminal, Tableau, SAP/ERP</dd></div>
-            <div><dt>Interests</dt><dd>Rugby, powerlifting, snowboarding, biking</dd></div>
-          </dl>
-        </div>
-      </div>
-      </div>
-    </div>
-  </section>
-
+  </div>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="skyline" id="skyline" aria-hidden="true">
-  <svg class="sk" viewBox="0 0 1200 210" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
-    <g class="d" style="--g:0"><path pathLength="1" d="M0 176 H1200"/></g>
-    <g class="d" style="--g:1"><path pathLength="1" d="M60 176 V118 L76 94 L115 76 L154 94 L170 118 V176"/>
-<path pathLength="1" d="M60 118 H170"/>
-<rect pathLength="1" x="98" y="132" width="34" height="44"/>
-<path pathLength="1" d="M98 132 L132 176 M132 132 L98 176"/>
-<rect pathLength="1" x="108" y="96" width="14" height="14"/>
-<path pathLength="1" d="M184 176 V96 A16 16 0 0 1 216 96 V176"/>
-<path pathLength="1" d="M184 120 H216 M184 146 H216"/>
-<path pathLength="1" d="M230 176 V152 M246 176 V152 M262 176 V152 M278 176 V152 M230 158 H278 M230 168 H278"/></g>
-    <g class="d" style="--g:2"><rect pathLength="1" x="312" y="124" width="170" height="52"/>
-<rect pathLength="1" x="324" y="134" width="8" height="11"/>
-<rect pathLength="1" x="324" y="154" width="8" height="11"/>
-<rect pathLength="1" x="342" y="134" width="8" height="11"/>
-<rect pathLength="1" x="342" y="154" width="8" height="11"/>
-<rect pathLength="1" x="360" y="134" width="8" height="11"/>
-<rect pathLength="1" x="360" y="154" width="8" height="11"/>
-<rect pathLength="1" x="414" y="134" width="8" height="11"/>
-<rect pathLength="1" x="414" y="154" width="8" height="11"/>
-<rect pathLength="1" x="432" y="134" width="8" height="11"/>
-<rect pathLength="1" x="432" y="154" width="8" height="11"/>
-<rect pathLength="1" x="450" y="134" width="8" height="11"/>
-<rect pathLength="1" x="450" y="154" width="8" height="11"/>
-<rect pathLength="1" x="468" y="134" width="8" height="11"/>
-<rect pathLength="1" x="468" y="154" width="8" height="11"/>
-<path pathLength="1" d="M382 124 V82 H412 V124"/>
-<path pathLength="1" d="M382 82 L397 60 L412 82"/>
-<circle pathLength="1" cx="397" cy="99" r="8"/>
-<path pathLength="1" d="M397 99 V94 M397 99 L401 101"/>
-<path pathLength="1" d="M450 124 L453 66 H461 L464 124"/>
-<path pathLength="1" d="M452 76 H462"/></g>
-    <g class="d" style="--g:3"><rect pathLength="1" x="540" y="146" width="36" height="30"/>
-<path pathLength="1" d="M586 176 V100 H616 V176"/>
-<path pathLength="1" d="M586 100 L601 76 L616 100"/>
-<path pathLength="1" d="M601 76 V62"/>
-<path pathLength="1" d="M636 176 V64 H688 V176"/>
-<path pathLength="1" d="M648 64 V54 H676 V64"/>
-<path pathLength="1" d="M662 54 V32"/>
-<path pathLength="1" d="M636 78 H688 M636 90 H688 M636 102 H688 M636 114 H688 M636 126 H688 M636 138 H688 M636 150 H688 M636 162 H688"/>
-<path pathLength="1" d="M704 176 V48 L746 40 V176"/>
-<path pathLength="1" d="M714 46.1 V176 M725 44.0 V176 M736 41.9 V176"/>
-<rect pathLength="1" x="758" y="128" width="40" height="48"/>
-<path pathLength="1" d="M766 140 H790 M766 152 H790 M766 164 H790"/>
-<rect pathLength="1" x="806" y="150" width="34" height="26"/></g>
-    <g class="d" style="--g:4"><rect pathLength="1" x="882" y="124" width="112" height="52"/>
-<path pathLength="1" d="M876 124 H1000"/>
-<path pathLength="1" d="M896 132 V176 M908 132 V176 M920 132 V176 M932 132 V176 M944 132 V176 M956 132 V176 M968 132 V176 M980 132 V176"/>
-<path pathLength="1" d="M908 124 A30 22 0 0 1 968 124"/>
-<path pathLength="1" d="M938 102 V92"/>
-<circle pathLength="1" cx="938" cy="89.5" r="2.5"/>
-<path pathLength="1" d="M1012 176 V136 L1042 116 L1072 136 V176"/>
-<path pathLength="1" d="M1036 116 V100 H1048 V116"/>
-<path pathLength="1" d="M1036 100 L1042 84 L1048 100"/>
-<rect pathLength="1" x="1035" y="150" width="14" height="26"/></g>
-    <g class="sk-labels">
-      <text x="168" y="200">AGAWAM</text>
-      <text x="397" y="200">LOWELL</text>
-      <text x="690" y="200">BOSTON</text>
-      <text x="976" y="200">CAMBRIDGE</text>
-    </g>
-  </svg>
-    </div>
-    <div class="foot-cols">
-      <div class="foot-id">
-        <b class="foot-name">Cole Stepanik</b>
-        <p>Grew up on a farm in Agawam. Finance and Accounting at UMass Lowell. Building AI tools for the work finance runs on.</p>
-      </div>
-      <nav class="foot-col" aria-label="Projects">
-        <h2>Projects</h2>
-        <a href="https://ownerhound.com" target="_blank" rel="noopener">Ownerhound</a>
-        <a href="#second-brain">2nd Brain</a>
-        <a href="brain.html">Build your own 2nd Brain</a>
-        <a href="#ccr-research-pipeline">CCR Research Pipeline</a>
-      </nav>
-      <div class="foot-col foot-inq" id="contact">
-        <h2>Inquiries</h2>
-        <a class="btn solid" href="mailto:cole_stepanik@student.uml.edu">Email me</a>
-        <a href="https://www.linkedin.com/in/cole-stepanik/" rel="me noopener" target="_blank"><i class="ph ph-linkedin-logo" aria-hidden="true"></i>LinkedIn</a>
-      </div>
-    </div>
-    <div class="foot-base">
-      <span>© <span id="yr">2026</span> Cole Stepanik</span>
-    </div>
-  </div>
+<footer class="reach" id="contact">
+  <h2>Contact</h2>
+  <ul>
+    <li><a href="mailto:cole_stepanik@student.uml.edu">cole_stepanik@student.uml.edu</a><button type="button" class="copy" data-copy="cole_stepanik@student.uml.edu" aria-label="Copy email address">Copy</button></li>
+    <li><a href="https://www.linkedin.com/in/cole-stepanik/" rel="noopener">linkedin.com/in/cole-stepanik</a><button type="button" class="copy" data-copy="https://www.linkedin.com/in/cole-stepanik/" aria-label="Copy LinkedIn address">Copy</button></li>
+  </ul>
+  <p class="vh" id="said" role="status"></p>
 </footer>
 
-<script>
-(function () {
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  /* ---- Observers (no scroll listeners) ---- */
-  var nav = document.getElementById('nav');
-  var sentinel = document.createElement('div');
-  sentinel.style.cssText = 'position:absolute;top:0;height:40px;width:1px;pointer-events:none';
-  document.body.prepend(sentinel);
-
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (e) { nav.classList.toggle('scrolled', !e[0].isIntersecting); }).observe(sentinel);
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('[data-reveal], #skyline').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('[data-reveal], #skyline').forEach(function (el) { el.classList.add('in'); });
-  }
-})();
-</script>
-<script src="sections/hero/section.js" defer></script>
-<script src="sections/ownerhound/section.js" defer></script>
-<script src="sections/work/section.js" defer></script>
-<script src="sections/about/section.js" defer></script>
-<script src="sections/umass/section.js" defer></script>
+<script src="rings-bg.js"></script>
+<script src="home.js"></script>
+<script src="clip.js" defer></script>
+<script src="farm/data.js"></script>
+<script src="farm/farm3d.js"></script>
 </body>
 </html>

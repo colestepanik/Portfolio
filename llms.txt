@@ -1,33 +1,36 @@
 # Cole Stepanik
 
-> Cole Stepanik is a Finance and Accounting senior at the University of Massachusetts Lowell Manning School of Business (Honors College, GPA 3.65, graduating May 2027) who builds AI tools for markets, deal sourcing, and research. He is recruiting for 2027 analyst roles in sales and trading and investment banking. Contact: cole_stepanik@student.uml.edu (inquiries) or colestepanik39@gmail.com. LinkedIn: https://www.linkedin.com/in/cole-stepanik/
+> Cole Stepanik is a Finance and Accounting senior at UMass Lowell, looking for a full-time role in private capital markets and alternatives, buy side or sell side, starting May 2027. Contact: cole_stepanik@student.uml.edu. LinkedIn: https://www.linkedin.com/in/cole-stepanik/
 
-## Current roles
-- Sourcing and Diligence, Anoush Holdings (search fund, Cambridge, MA), Summer 2026 to present: proprietary outbound sourcing, owner qualification, CRM of about 350 targets, first-pass CIM screens, trains incoming interns.
-- Co-Founder and President, Commonwealth Capital Research (CCR), UMass Lowell, January 2025 to present: student investment research organization, 20+ members, five sector teams.
-- Senior Class President, UMass Lowell Class of 2027.
-- Captain, UMass Lowell Intercollegiate Sales Team (member from October 2025, captain from spring 2026). 1st place at the UML Manning Sales Challenge (Pfizer), ALKU Sales Challenge, and Medicus Sales Competition; 4th at the CSI Invitational.
-- Finance Chair, AI Multidisciplinary Society (AIM), UMass Lowell.
-- Communications Chair, UMass Lowell Accounting Society.
+## Next
+- Financial Institutions Group Fellow, QueensGiant, New York, from January 2027: a small advisory firm in asset based finance and private credit. Cole will call banks and credit unions, on the sell side, about software that shows them what's in their loan books.
+- Sitting for the FINRA Series 63 in January 2027 and the Series 79 after.
 
-## Past experience
-- Investor Services Intern, Franklin Templeton, Boston, MA, from June 2025.
-- Accountant and Farmhand, Richard Stepanik Farms, Agawam, MA (family business).
+## Experience
+- Sourcing and Diligence, lead intern, Anoush Holdings (search fund), remote, August to December 2026: hundreds of calls to business owners, a CRM of about 350 targets, first-pass screens of brokered deals, and training for new interns.
+- Investor Services Intern, Franklin Templeton, Boston, June 2025 to July 2026: calls from investors and asset managers on transactions, account changes, tax withholding, estates and 529 plans, plus portfolio reconciliations.
+
+## Campus
+- Captain, UMass Lowell sales team.
+- Co-Founder and Co-President, Commonwealth Capital Research, January 2025 to present: 20+ members, five sector teams.
+- Senior Class President, Class of 2027.
+- Finance Chair, AI Multidisciplinary Society. Communications Chair, Accounting Society.
 
 ## Competitions
-- Georgia State University Valuation Challenge, fall 2026: built the comparable companies, precedent transactions, sensitivity analysis and final presentation for a Texas Gulf Coast EPC contractor; teammates built the 3-statement model and DCF.
+- First place: Manning Sales Challenge (Pfizer), Medicus Sales Competition, ALKU Sales Challenge. Fourth place: Love's CSI Invitational.
+- Georgia State Valuation Challenge, fall 2026: Cole built the comps, precedents and sensitivities. Teammates built the three-statement model and DCF.
 
 ## Credentials
-- FINRA Securities Industry Essentials (SIE), passed summer 2026.
+- FINRA Securities Industry Essentials (SIE), passed.
 
-## AI projects
-- Ownerhound (flagship, live at https://ownerhound.com): cold call workspace built by Cole. Verifies phones, owners, licenses, and business entities against company websites, state license records, and business filings before a caller dials, then runs each call on one screen (script, log, follow-up email or text, next touch). For agencies, contractors, sales teams, and searchers.
-- 2nd Brain: personal operating system built on an Obsidian vault and Claude skills, synced through Google Drive; loads context per task, applies written decision rules, writes back, keeps a dated daily log. Public build guide at https://colestepanik.vercel.app/brain.html
-- CCR Research Pipeline: two Claude skills that deep-learn a finance topic and produce a finished newsletter article as a PDF.
-
-## Skills
-Claude, Claude Code, Claude API, agent and skill design, Lovable, Excel (VBA), Bloomberg Terminal, Tableau, SAP/ERP.
+## Projects
+- Ownerhound (https://ownerhound.com): a cold call tool that puts everything known about an owner on one screen before the call.
+- 2nd Brain: one vault of notes that every AI tool Cole uses can read. Free build guide: https://colestepanik.vercel.app/brain.html
+- Richard Stepanik Farms: 32 years of the family farm's handwritten notes rebuilt into modern analysis.
 
 ## Pages
-- [Portfolio and full resume](https://colestepanik.vercel.app/)
-- [Build your own 2nd Brain](https://colestepanik.vercel.app/brain.html): free beginner guide by Cole Stepanik to building an Obsidian vault that Claude or ChatGPT reads every chat, synced through Google Drive. Windows and Mac, about 45 minutes. Nothing to unzip: after Google Drive is connected, one prompt has the AI create the vault's folders, interview you, write your notes, and make the /brain skill or ChatGPT Project instructions.
+- [Home](https://colestepanik.vercel.app/)
+- [Projects](https://colestepanik.vercel.app/projects.html)
+- [Competitions](https://colestepanik.vercel.app/competitions.html)
+- [Campus involvement](https://colestepanik.vercel.app/campus.html)
+- [Build your own 2nd Brain](https://colestepanik.vercel.app/brain.html)

@@ -1,0 +1,35 @@
+/* The footer on every page but the home page: one line of single words that drifts to the left. foot.js moves it.
+   Without scripts, or with motion turned off, it is a normal line you swipe or scroll sideways. */
+.foot { position: relative; margin-top: 12px; background: #0f1115; overflow: hidden; }
+.foot-view { overflow-x: auto; scrollbar-width: none; margin-right: 64px; }
+.foot.is-live .foot-view { overflow: hidden; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.foot.is-drag .foot-view { cursor: grabbing; }
+.foot.is-drag a { pointer-events: none; }
+.foot-row { display: flex; width: max-content; will-change: transform; }
+.foot-set { display: flex; list-style: none; margin: 0; padding: 0; }
+/* Each group: its name in grey, then its words with short lines between them. A taller line ends the group. */
+.foot-set .grp { display: flex; align-items: center; margin: 0; padding: 0 20px 0 34px; }
+.foot-set .grp::after { content: ""; width: 1px; height: 40px; margin-left: 34px; margin-right: -20px; background: rgb(255 255 255 / .42); }
+.foot-set ul { display: flex; list-style: none; margin: 0; padding: 0; }
+.foot-set ul li { display: flex; align-items: center; margin: 0; }
+.foot-set ul li + li::before { content: ""; width: 1px; height: 16px; background: rgb(255 255 255 / .24); }
+.foot-set a, .foot-set span { display: flex; align-items: center; height: 84px; padding: 0 18px; color: #cdd1d9; font: 500 21px/1 var(--sans); letter-spacing: -.012em; text-decoration: none; white-space: nowrap; }
+.foot-set .grp > a, .foot-set .grp > span { padding-left: 0; color: #a4aab6; font-size: 16px; font-weight: 450; letter-spacing: 0; }
+.foot-set a:hover { color: #8ab4ff; }
+.foot-set a:focus-visible, .foot-sw:focus-visible { outline: 2px solid #8ab4ff; outline-offset: -4px; border-radius: 4px; }
+.foot-sw { display: none; position: absolute; right: 10px; top: 20px; place-items: center; width: 44px; height: 44px; padding: 0; background: none; border: 0; color: #a4aab6; cursor: pointer; }
+.foot.is-live .foot-sw { display: grid; }
+.foot-sw i { width: 12px; height: 14px; border: solid currentColor; border-width: 0 4px; }
+.foot-sw[aria-pressed="true"] i { width: 13px; border: 0; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.foot-sw:hover { color: #e8eaee; }
+.guide + .foot, main:has(.guide) + .foot { margin-top: 96px; }
+@media (max-width: 860px) {
+  .foot { margin-top: 0; }
+  .foot-view { margin-right: 52px; }
+  .foot-set a, .foot-set span { height: 68px; padding: 0 14px; font-size: 18px; }
+  .foot-set .grp { padding-left: 22px; }
+  .foot-set .grp::after { height: 34px; margin-left: 20px; }
+  .foot-set .grp > a, .foot-set .grp > span { font-size: 15px; }
+  .foot-sw { right: 4px; top: 12px; }
+}
+@media print { .foot { display: none !important; } }

@@ -1,0 +1,92 @@
+/* The loan picture, from the Stack version. One number, --loss, drives it. site.css does the rest of the page. */
+@property --loss { syntax: "<number>"; inherits: true; initial-value: 8; }
+
+
+.stack { --ta: #c6daff; --tb: #8ab4ff; --tc: #5681cd; --te: #37568f; --u: 5.5px; --gut: 118px; margin-top: 64px; font-size: 17px; }   /* paid first is lightest */
+.nb { white-space: nowrap; }
+.stack em { font-style: normal; }
+.stack h2 { letter-spacing: 0; }
+.flow { margin-top: 112px; }
+.flow-lead { max-width: 34em; margin-top: 18px; font-size: 20px; line-height: 1.5; color: var(--soft); }
+/* The stack. Every height is a count of --u, so the picture is to scale. */
+.stack { --loss: 8; position: relative; display: grid; grid-template-columns: var(--gut) minmax(0, 1fr) minmax(0, 1.18fr); column-gap: 0;
+  grid-template-rows: calc(70 * var(--u)) calc(15 * var(--u)) calc(10 * var(--u)) calc(5 * var(--u)); }
+.tower { grid-column: 2; grid-row: 1 / -1; position: relative; }
+.tower i { position: absolute; left: 0; right: 0; }
+.tower i::before, .tower i::after { content: ""; position: absolute; inset: 0;
+  --lost: clamp(0px, (var(--loss) - var(--under)) * var(--u), var(--size) * var(--u)); }
+.tower i::before { border: 1px solid rgb(138 180 255 / .6); clip-path: inset(calc(100% - var(--lost)) 0 0 0); }
+.tower i::after { background: linear-gradient(var(--bg) 0 var(--cap, 2px), transparent var(--cap, 2px)), repeating-linear-gradient(to top, color-mix(in srgb, var(--tint) var(--cut, 84%), var(--bg)) 0 1px, var(--tint) 1px var(--u)); clip-path: inset(0 0 var(--lost) 0); }
+.tower .a { --size: 70; --under: 30; --tint: var(--ta); --cap: 0px; }
+.tower .b { --size: 15; --under: 15; --tint: var(--tb); }
+.tower .c { --size: 10; --under: 5;  --tint: var(--tc); }
+.tower .e { --size: 5;  --under: 0;  --tint: var(--te); }
+.tower i { height: calc(var(--size) * var(--u)); bottom: calc(var(--under) * var(--u)); }
+
+/* The loss line and its handle. The real slider lies on top of them, see-through, and its thumb is as tall as the handle,
+   so the pointer, the line and the number always agree. */
+.loss { grid-column: 1 / 3; grid-row: 1 / -1; position: relative; }
+.loss::after { content: ""; position: absolute; left: calc(var(--gut) - 14px); right: 0; bottom: -1px; height: 2px; background: #f4f6fa;
+  transform: translateY(calc(var(--loss) * var(--u) * -1)); }
+/* An up and a down arrow mark the handle as something to drag. Without scripts it is only a label. */
+.js .grip::before { content: ""; width: 9px; height: 14px; margin-right: 4px; background: #5b6472; clip-path: polygon(50% 0, 100% 40%, 0 40%, 50% 0, 50% 100%, 0 60%, 100% 60%, 50% 100%); }
+.grip b { font-weight: inherit; }
+.grip { position: absolute; left: calc(var(--gut) - 14px); bottom: 0; display: flex; align-items: center; justify-content: center; gap: .3em; width: 104px; height: 44px;
+  background: #f4f6fa; color: #0b0c0f; border-radius: var(--r); font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap;
+  transform: translate(-100%, calc(50% - var(--loss) * var(--u))); }
+.loss:hover .grip { background: #fff; }
+.loss input { display: none; }
+.js .loss input { display: block; position: absolute; z-index: 1; left: 0; bottom: -22px; width: 100%; height: calc(40 * var(--u) + 44px); margin: 0; padding: 0;
+  -webkit-appearance: none; appearance: none; writing-mode: vertical-lr; direction: rtl; background: none; opacity: 0; cursor: ns-resize; touch-action: none; }
+.loss input::-webkit-slider-runnable-track { -webkit-appearance: none; width: 100%; height: 100%; }
+.loss input::-webkit-slider-thumb { -webkit-appearance: none; width: 100%; height: 44px; }
+.loss input::-moz-range-thumb { width: 100%; height: 44px; border: 0; }
+.loss input:focus-visible ~ .grip { outline: 2px solid var(--acc); outline-offset: 3px; }
+
+.says { grid-column: 3; grid-row: 1; padding-left: 32px; }
+.says h2, .says .ask { font-size: 17px; line-height: 1.45; font-weight: 400; color: var(--soft); }
+.tell { margin-top: 18px; min-height: 4.8em; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -.02em; }
+.note { margin-top: 18px; font-size: 14.5px; line-height: 1.45; color: var(--mute); max-width: 21em; }
+
+.holders { grid-column: 3; grid-row: 1 / -1; display: grid; grid-template-rows: subgrid; padding-left: 32px; pointer-events: none; }
+.holders li { display: grid; grid-template-columns: 4.6em 3.9em 1fr; align-items: center; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.holders li:first-child { align-items: end; padding-bottom: 18px; }
+.holders b { font-weight: 600; }
+.holders span, .holders em { color: var(--mute); }
+.holders .hit em { color: var(--text); font-weight: 600; }
+
+
+@media (prefers-reduced-motion: no-preference) { .stack { transition: --loss .16s ease-out; } }
+@media (forced-colors: active) { .tower, .loss { forced-color-adjust: none; } }
+@media (min-height: 1000px) { .stack { --u: 7px; } }
+@media (max-height: 800px) { .stack { --u: 5px; } }
+.hint { display: none; } .js .hint { display: inline; }
+@media (min-width: 1280px) { .tell { min-height: 3.6em; font-size: 26px; } }   /* never more than three lines here */
+
+@media (max-width: 767px) {
+  .stack { --u: 3px; --cut: 91%; --gut: 68px; margin-top: 40px; grid-template-columns: var(--gut) minmax(0, 1fr) 190px;
+    grid-template-rows: auto calc(70 * var(--u)) calc(15 * var(--u)) calc(10 * var(--u)) calc(5 * var(--u)) auto; }
+  .says { display: contents; }
+  .says h2, .says .ask { grid-column: 1 / -1; grid-row: 1; font-size: 16px; margin-bottom: 14px; }
+  .tell { grid-column: 3; grid-row: 2; margin: -3px 0 0; min-height: 0; padding-left: 14px; font-size: 20px; line-height: 1.25; letter-spacing: -.012em; }
+  .note { grid-column: 1 / -1; grid-row: 6; margin-top: 24px; max-width: none; font-size: 14px; }
+  .tower, .loss { grid-row: 2 / 6; }
+  .loss::after, .grip { left: calc(var(--gut) - 6px); }
+  .grip { width: 62px; font-size: 15px; }
+  .grip > span { display: none; }
+  .js .hint { display: block; }
+  .holders { grid-row: 2 / 6; padding-left: 14px; font-size: 14px; }
+  .holders li { grid-template-columns: 58px 44px 1fr; }
+  .holders li:first-child { padding-bottom: 12px; }
+
+}
+/* With a finger, only the handle drags. Everywhere else, the page scrolls. */
+@media (pointer: coarse) {
+  .js .loss input { width: var(--gut); pointer-events: none; }
+  .loss input::-webkit-slider-thumb { pointer-events: auto; }
+  .loss input::-moz-range-thumb { pointer-events: auto; }
+}
+
+@media print { .hint, .js .hint, .js .grip::before { display: none; } .stack { print-color-adjust: exact; -webkit-print-color-adjust: exact; break-inside: avoid; } }
+
+@media (max-width: 860px) { .flow { margin-top: 72px; } .flow-lead { font-size: 18px; } }

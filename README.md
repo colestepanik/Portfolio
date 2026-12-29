@@ -1,10 +1,10 @@
 # Cole Stepanik portfolio
 
-Two pages: `index.html` (portfolio and resume) and `brain.html` (the Build your own 2nd Brain guide), sharing `site.css`. Dark grey, photographic, Mercury-inspired.
+`index.html` is the home page, with a page for each project, job and club. `brain.html` is the Build your own 2nd Brain guide.
 
 | File | What it does |
 |---|---|
-| `index.html` | The site. The resume shows as a timeline: one arrow running down the page with a branch for each role (school on the left, career on the right); the full resume stays in the HTML (hidden on screen) for search engines, AI crawlers, and the Full resume (PDF) button, plus JSON-LD structured data. |
+| `index.html` | Home page, styled by `home.css`. The other pages use `pages.css`. |
 | `llms.txt` | Plain-text summary written for AI crawlers (ChatGPT, Claude, Perplexity). |
 | `robots.txt` | Explicitly allows search and AI crawlers. |
 | `sitemap.xml` | Tells Google what to index. |
@@ -15,10 +15,6 @@ Two pages: `index.html` (portfolio and resume) and `brain.html` (the Build your 
 | `img/` | Background photos (`bg-*.webp`, from Unsplash), real READ Market Engine pages, and logos in `img/logos/`, all converted to white marks on transparent (`*-white.webp`): UMass Lowell from Wikimedia Commons, Franklin Templeton from Wikipedia, and your CCR, A.I.M., Sales Team, Seniors Class of 2027, and Accounting Society files. The Anoush Holdings mark is a type recreation (Libre Baskerville) because the original image didn't come through; swap in the real file as `img/logos/anoush-white.webp` if you have it. |
 
 Scroll animations are pure CSS (scroll-driven animations) with an IntersectionObserver fallback, and everything goes static for visitors with reduced motion turned on. Firefox gets the reveals but not the scroll-linked effects; nothing breaks.
-
-## Testing backgrounds
-
-Open `index.html?test` to show the tester bar at the bottom. **Look** picks which of the two photos (night peak, starry range) sits behind each section; the default is **3, Peak only**: one photo the whole way down that dims under the content as you scroll. **Blend** only matters for looks where the photo changes between sections (Dissolve fades straight across, Edge colors fades through a gradient of the two photos' edge colors, Black dips through near-black). Choices are saved in the URL (`?look=3&tx=none`). Visitors never see the tester unless `?test` is in the link.
 
 ## Go live (about 20 minutes, ~$12 a year)
 
